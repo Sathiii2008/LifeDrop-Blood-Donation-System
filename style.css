@@ -1,0 +1,563 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #e53945;
+    --dark: #8e1725;
+    --light: #fff1f2;
+    --text: #292929;
+    --white: #ffffff;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background: #ffffff;
+    color: var(--text);
+}
+
+/* NAVBAR */
+
+.navbar {
+    width: 100%;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 20px rgba(0,0,0,0.06);
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 800;
+    color: var(--primary);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text);
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--primary);
+}
+
+.nav-links .nav-btn {
+    background: var(--primary);
+    color: white;
+    padding: 12px 22px;
+    border-radius: 30px;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 620px;
+    padding: 90px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    background: linear-gradient(120deg, #fff0f1, #ffffff, #ffe4e7);
+}
+
+.hero-content {
+    max-width: 620px;
+}
+
+.hero-tag {
+    display: inline-block;
+    background: #ffe0e3;
+    color: var(--dark);
+    padding: 10px 18px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 6vw, 68px);
+    line-height: 1.15;
+    color: var(--dark);
+    font-weight: 800;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: var(--primary);
+}
+
+.hero p {
+    font-size: 16px;
+    line-height: 1.9;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: var(--primary);
+    color: white;
+    box-shadow: 0 8px 20px rgba(229,57,69,0.2);
+}
+
+.btn-primary:hover {
+    background: var(--dark);
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    border: 2px solid var(--primary);
+    color: var(--primary);
+}
+
+.btn-outline:hover {
+    background: var(--primary);
+    color: white;
+}
+
+.hero-note {
+    margin-top: 28px;
+    color: var(--dark);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* HERO VISUAL */
+
+.hero-visual {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+}
+
+.blood-circle {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background: linear-gradient(145deg, #ff6470, #c41230);
+    box-shadow: 0 20px 60px rgba(196,18,48,0.25);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    border: 12px solid #ffe0e3;
+}
+
+.blood-circle span {
+    font-size: 75px;
+}
+
+.blood-circle h2 {
+    font-size: 28px;
+    margin: 5px 0;
+}
+
+.blood-circle p {
+    color: white;
+    font-size: 14px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* SECTIONS */
+
+.section {
+    padding: 90px 8%;
+    text-align: center;
+}
+
+.section-label {
+    display: inline-block;
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.section h2 {
+    font-size: 36px;
+    color: var(--dark);
+    margin-bottom: 18px;
+}
+
+.section-desc {
+    max-width: 700px;
+    margin: 0 auto 45px;
+    color: #777;
+    line-height: 1.8;
+}
+
+/* ABOUT */
+
+.about h2 span {
+    color: var(--primary);
+}
+
+.about-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.about-card {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.06);
+    transition: 0.3s;
+    border: 1px solid #f4e4e6;
+}
+
+.about-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(229,57,69,0.12);
+}
+
+.about-card span {
+    font-size: 42px;
+}
+
+.about-card h3 {
+    margin: 18px 0 12px;
+    color: var(--dark);
+}
+
+.about-card p {
+    color: #777;
+    line-height: 1.7;
+}
+
+/* BLOOD GROUPS */
+
+.blood-section {
+    background: #fff7f8;
+}
+
+.blood-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.blood-card {
+    padding: 35px 20px;
+    background: white;
+    border: 1px solid #f5d5d9;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+    transition: 0.3s;
+}
+
+.blood-card:hover {
+    transform: translateY(-8px);
+    background: var(--primary);
+    color: white;
+}
+
+.blood-card h3 {
+    color: var(--primary);
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.blood-card:hover h3 {
+    color: white;
+}
+
+.blood-card p {
+    font-size: 14px;
+    color: #777;
+}
+
+.blood-card:hover p {
+    color: white;
+}
+
+/* HOW IT WORKS */
+
+.steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.step-card {
+    padding: 35px 25px;
+    border-radius: 18px;
+    background: var(--light);
+    border: 1px solid #f5d5d9;
+    transition: 0.3s;
+}
+
+.step-card:hover {
+    transform: translateY(-8px);
+}
+
+.step-number {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background: var(--primary);
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.step-card h3 {
+    color: var(--dark);
+    margin-bottom: 12px;
+}
+
+.step-card p {
+    color: #666;
+    line-height: 1.7;
+}
+
+/* CTA */
+
+.cta {
+    background: linear-gradient(120deg, #8e1725, #e53945);
+    color: white;
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.cta h2 {
+    font-size: 36px;
+    margin-bottom: 18px;
+}
+
+.cta p {
+    margin-bottom: 30px;
+    line-height: 1.8;
+}
+
+.btn-light {
+    background: white;
+    color: var(--dark);
+}
+
+.btn-light:hover {
+    background: #ffe4e7;
+    transform: translateY(-3px);
+}
+
+/* FOOTER */
+
+/* ELEGANT FOOTER */
+
+footer {
+    background: linear-gradient(135deg, #35101b, #641c32, #8e263f);
+    color: #ffffff;
+    padding: 65px 8% 25px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.footer-logo {
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+.footer-logo::first-letter {
+    color: #ff8298;
+}
+
+footer p {
+    color: #f4dce2;
+    font-size: 14px;
+    line-height: 1.9;
+    max-width: 600px;
+    margin: 0 auto 12px;
+}
+
+.copyright {
+    border-top: 1px solid rgba(255,255,255,0.18);
+    margin-top: 30px !important;
+    padding-top: 22px;
+    color: #e8c5ce;
+    font-size: 13px;
+    letter-spacing: 0.3px;
+}
+
+footer p:last-child {
+    margin-bottom: 0;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 900px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .about-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .blood-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .steps {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media(max-width: 500px) {
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero-visual {
+        margin-top: 20px;
+    }
+
+    .blood-circle {
+        width: 230px;
+        height: 230px;
+    }
+
+    .blood-circle span {
+        font-size: 55px;
+    }
+
+    .section {
+        padding: 65px 6%;
+    }
+
+    .section h2 {
+        font-size: 28px;
+    }
+
+    .blood-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+}
+
+/* TEXT ALIGNMENT FIX */
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    letter-spacing: 0;
+    word-spacing: 0;
+}
+
+.hero-content {
+    max-width: 580px;
+}
+
+.hero h1 {
+    letter-spacing: -1.5px;
+    line-height: 1.2;
+}
+
+.hero p {
+    max-width: 540px;
+    line-height: 1.8;
+    text-align: left;
+}
+
+.section h2 {
+    line-height: 1.4;
+    letter-spacing: -0.5px;
+}
+
+.section-desc {
+    max-width: 650px;
+    line-height: 1.8;
+    text-align: center;
+}
+
+.about-card p,
+.step-card p {
+    line-height: 1.8;
+    text-align: center;
+}
+
+.cta h2,
+.cta p {
+    line-height: 1.6;
+}
+
+@media(max-width: 900px) {
+    .hero p {
+        text-align: center;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
